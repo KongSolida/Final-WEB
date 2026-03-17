@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final</title>
+    <link rel="stylesheet"href="CSS/addpro.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Dashboard</h2>
+        <ul>
+            <li>Products</li>
+            <li>Categories</li>
+            <li>Orders</li>
+            <li>Users</li>
+            <li>Settings</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+        <h1>Add Product</h1>
+
+        <input type="text" id="name" class="form-control" placeholder="Product Name">
+        <input type="number" id="price" class="form-control" placeholder="Price">
+        <input type="number" id="qty" class="form-control" placeholder="Quantity">
+
+        <select id="category" class="form-control">
+            <option>Select Category</option>
+            <option>Soft Drink</option>
+            <option>Snack</option>
+        </select>
+
+        <textarea id="description" class="form-control" placeholder="Description"></textarea>
+
+        <button class="btn btn-primary" onclick="addProduct()">Save Product</button>
+        <h1>List Products</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Product Name</th>
+                    <th>Price</th>
+                    <th>Qty</th>
+                    <th>Category</th>
+                    <th>Description</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="productTable">
+            </tbody>
+        </table>
+    </div>
+    
+
+</body>
+<script src="js/addpro.js"></script>
+</html>
